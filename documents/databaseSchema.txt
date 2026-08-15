@@ -1,0 +1,43 @@
+user
+    - user ID
+    - User First/Lase Name
+    - User Email
+    - User Password
+    - Date & Time 
+
+Job-Tracker
+    - Company Name
+    - Job Position Title
+    - Location
+    - Date Posted
+    - Date Applied
+    - Link
+        Job Portal
+        Job Posting
+        Other
+    - Status
+        Applied
+            Interviewing
+            Rejected
+        Not Appliedm
+    - Notes
+
+Applied
+    - Company Name
+    - Job Position Title
+    - Location
+    - Date Posted
+    - Date Applied
+    - Status
+        Interviewing
+        Rejected
+    - Link
+
+Not Applied
+    - Company Name
+    - Job Position Title
+    - Location
+    - Date Posted
+    - Days since job was Posted
+    - Link
+
